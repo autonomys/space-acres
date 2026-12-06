@@ -13285,7 +13285,7 @@ dependencies = [
 
 [[package]]
 name = "space-acres"
-version = "0.2.24"
+version = "0.2.25"
 dependencies = [
  "anyhow",
  "arc-swap",
