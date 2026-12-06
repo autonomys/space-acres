@@ -3,6 +3,23 @@ use std::path::Path;
 use std::{env, fs};
 
 fn main() {
+    // TODO: Remove once curve25519-dalek 4.x is no longer in the dependency graph.
+    // RUSTSEC-2026-0620: curve25519-dalek's nightly AVX-512 backend is affected on x86_64.
+    // .cargo/config.toml forces the serial backend, but RUSTFLAGS replaces that config, so
+    // fail loudly when the flag is missing instead of silently building the affected backend.
+    if env::var("CARGO_CFG_TARGET_ARCH").as_deref() == Ok("x86_64")
+        && env::var("CARGO_CFG_CURVE25519_DALEK_BACKEND").as_deref() != Ok("serial")
+    {
+        panic!(
+            "curve25519-dalek must use the serial backend on x86_64: this project accepts only \
+            serial for RUSTSEC-2026-0620 (fiat and AVX2 simd are unaffected by the advisory but \
+            not accepted here). Put --cfg curve25519_dalek_backend=\"serial\" in the effective \
+            rustflags (RUSTFLAGS, CARGO_ENCODED_RUSTFLAGS, CARGO_BUILD_RUSTFLAGS or \
+            target.*.rustflags), or run cargo from the project root so .cargo/config.toml is \
+            discovered."
+        );
+    }
+
     let mut generated =
         generate("res/translations", MessageBundleCodeGenerator::new("en")).unwrap();
     // This is a hack for making sure `NUMBER()` is supported, see https://github.com/projectfluent/fluent-rs/pull/353#issuecomment-2266336661
