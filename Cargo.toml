@@ -73,13 +73,13 @@ reqwest = { version = "0.12.8", default-features = false, features = ["json", "r
 sc-client-api = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sc-client-db = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sc-consensus-slots = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
-sc-consensus-subspace = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
+sc-consensus-subspace = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
 sc-network = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sc-network-types = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sc-rpc = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sc-service = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sc-storage-monitor = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
-sc-subspace-chain-specs = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
+sc-subspace-chain-specs = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
 sc-utils = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 schnellru = "0.2.4"
 semver = "1.0.23"
@@ -88,26 +88,26 @@ serde_json = "1.0.133"
 simple_moving_average = "1.0.2"
 sp-api = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sp-consensus = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
-sp-consensus-subspace = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
+sp-consensus-subspace = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
 sp-crypto-hashing = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
 sp-core = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
-sp-objects = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
+sp-objects = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
 sp-runtime = { git = "https://github.com/autonomys/polkadot-sdk", rev = "c2ece7ab11f8245193c3fe4c398e192e096e5394", default-features = false }
-subspace-archiving = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-core-primitives = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-data-retrieval = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-erasure-coding = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-fake-runtime-api = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-farmer = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d", default-features = false }
-subspace-farmer-components = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-kzg = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-networking = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-process = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-proof-of-space = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-proof-of-space-wgpu = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-rpc-primitives = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-runtime-primitives = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
-subspace-service = { git = "https://github.com/autonomys/subspace", rev = "a31e3ca44573e5112c2bdea0bb8a3e414ebe1c9d" }
+subspace-archiving = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-core-primitives = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-data-retrieval = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-erasure-coding = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-fake-runtime-api = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-farmer = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915", default-features = false }
+subspace-farmer-components = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-kzg = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-networking = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-process = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-proof-of-space = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-proof-of-space-wgpu = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-rpc-primitives = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-runtime-primitives = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
+subspace-service = { git = "https://github.com/autonomys/subspace", rev = "777d6d1c27ef13cbfb2860fcc20c80f804a61915" }
 sys-locale = "0.3.1"
 tempfile = "3.13.0"
 thiserror = "2.0.1"

@@ -1,0 +1,4 @@
+[build]
+# TODO: Remove once curve25519-dalek 4.x is no longer in the dependency graph.
+# RUSTSEC-2026-0620: force curve25519-dalek's serial backend to drop the nightly AVX-512 runtime path; environment rustflags (RUSTFLAGS, CARGO_ENCODED_RUSTFLAGS, CARGO_BUILD_RUSTFLAGS, target.*.rustflags) override this file, so release.yml repeats the value on purpose.
+rustflags = ["--cfg", 'curve25519_dalek_backend="serial"']
